@@ -16,10 +16,10 @@
 
 <br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=e7a35c)](https://my-portfolio-chi-brown-62.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=8eb8b0)](https://www.linkedin.com/in/brijesh-yadav-78610619b)
-[![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=e7a35c)](mailto:brijeshrnq2312@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume_PDF-0d1117?style=for-the-badge&logo=readthedocs&logoColor=f7f0e6)](https://my-portfolio-chi-brown-62.vercel.app/brijesh-yadav-resume.pdf)
+[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=vercel&logoColor=e7a35c)](https://my-portfolio-chi-brown-62.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=8eb8b0)](https://www.linkedin.com/in/brijesh-yadav-78610619b)
+[![Email](https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=e7a35c)](mailto:brijeshrnq2312@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume_PDF-161b22?style=for-the-badge&logo=readthedocs&logoColor=f7f0e6)](https://my-portfolio-chi-brown-62.vercel.app/brijesh-yadav-resume.pdf)
 
 </div>
 
@@ -27,7 +27,7 @@
 
 ### Notable Projects
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/brijeshyadav2312/clip-studio">clip-studio</a></h4>
