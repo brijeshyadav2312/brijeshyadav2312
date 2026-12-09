@@ -181,11 +181,7 @@
   "socials": {
     "items": [
       {
-        "icon": "brand:github",
-        "url": "https://github.com/brijeshyadav2312"
-      },
-      {
-        "icon": "work",
+        "icon": "brand:linkedin",
         "url": "https://www.linkedin.com/in/brijesh-yadav-78610619b"
       },
       {
@@ -193,11 +189,11 @@
         "url": "https://x.com/ky_brijesh"
       },
       {
-        "icon": "mail",
+        "icon": "brand:email",
         "url": "mailto:brijeshrnq2312@gmail.com"
       },
       {
-        "icon": "brand:vercel",
+        "icon": "brand:portfolio",
         "url": "https://my-portfolio-chi-brown-62.vercel.app/"
       }
     ],
