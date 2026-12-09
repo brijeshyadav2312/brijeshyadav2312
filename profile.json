@@ -21,7 +21,7 @@
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Brijesh Yadav",
-    "subtitle": "Frontend engineer crafting AI-powered interfaces.\nAccessibility-first, motion-aware, detail-obsessed.",
+    "subtitle": "Frontend engineer for AI chat interfaces.\nEx-Enterprise Bot. Open to new roles.",
     "typing": true,
     "avatarShape": "sunny",
     "chips": [
@@ -30,8 +30,8 @@
         "label": "Sonbhadra, India"
       },
       {
-        "icon": "bolt",
-        "label": "AI UI"
+        "icon": "work",
+        "label": "Open to work"
       },
       {
         "icon": "code",
@@ -44,15 +44,19 @@
     "items": [
       {
         "icon": "work",
-        "label": "Frontend Engineer at Enterprise Bot"
+        "label": "Frontend engineer · ex-Enterprise Bot (2023–2026)"
       },
       {
         "icon": "rocket_launch",
-        "label": "2+ yrs shipping enterprise AI chat UI for Generali, Birkenstock, Raiffeisen and SWICA"
+        "label": "Built streaming React chat UIs and the BotForge config tool"
       },
       {
         "icon": "accessibility_new",
         "label": "WCAG 2.1 AA, Playwright and axe-core in the workflow"
+      },
+      {
+        "icon": "verified",
+        "label": "Available immediately · open to relocate"
       }
     ]
   },
@@ -96,8 +100,8 @@
             "label": "MCP"
           },
           {
-            "icon": "brand:anthropic",
-            "label": "Anthropic"
+            "icon": "bolt",
+            "label": "Streaming UI"
           }
         ]
       },
