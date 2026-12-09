@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "login": "brijeshyadav2312",
+  "seed": "#E7A35C",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Brijesh Yadav",
+    "subtitle": "Frontend engineer crafting AI-powered interfaces.\nAccessibility-first, motion-aware, detail-obsessed.",
+    "typing": true,
+    "avatarShape": "sunny",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Sonbhadra, India"
+      },
+      {
+        "icon": "bolt",
+        "label": "AI UI"
+      },
+      {
+        "icon": "code",
+        "label": "React · TypeScript"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "work",
+        "label": "Frontend Engineer at Enterprise Bot"
+      },
+      {
+        "icon": "rocket_launch",
+        "label": "2+ yrs shipping enterprise AI chat UI for Generali, Birkenstock, Raiffeisen and SWICA"
+      },
+      {
+        "icon": "accessibility_new",
+        "label": "WCAG 2.1 AA, Playwright and axe-core in the workflow"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Core",
+        "items": [
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:nextdotjs",
+            "label": "Next.js"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:tailwindcss",
+            "label": "Tailwind"
+          }
+        ]
+      },
+      {
+        "title": "AI / UI",
+        "items": [
+          {
+            "icon": "brand:claude",
+            "label": "Claude"
+          },
+          {
+            "icon": "brand:googlegemini",
+            "label": "Gemini"
+          },
+          {
+            "icon": "hub",
+            "label": "MCP"
+          },
+          {
+            "icon": "brand:anthropic",
+            "label": "Anthropic"
+          }
+        ]
+      },
+      {
+        "title": "Tooling",
+        "items": [
+          {
+            "icon": "brand:vite",
+            "label": "Vite"
+          },
+          {
+            "icon": "brand:nodedotjs",
+            "label": "Node.js"
+          },
+          {
+            "icon": "brand:postgresql",
+            "label": "PostgreSQL"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "Actions"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "clip-studio",
+      "responsive-audit",
+      "Hawaayein-weatherApp",
+      "youtubevideo-download-ui"
+    ],
+    "overrides": {
+      "clip-studio": {
+        "icon": "movie",
+        "shape": "soft",
+        "text": "Turn long videos into vertical, captioned shorts locally — face tracking, animated captions and LLM highlight picking."
+      },
+      "responsive-audit": {
+        "icon": "devices",
+        "shape": "gem",
+        "text": "Agent skill and deterministic CLI for catching responsive layout breaks across exact breakpoints and device profiles."
+      },
+      "Hawaayein-weatherApp": {
+        "icon": "partly_cloudy_day",
+        "shape": "flower",
+        "text": "Accessible weather and AQI dashboard with city search, geolocation, hourly and 7-day forecasts."
+      },
+      "youtubevideo-download-ui": {
+        "icon": "download",
+        "shape": "sunny",
+        "text": "Desktop UI for high-speed 4K/8K 60FPS video and audio downloads with chunking and progress tracking."
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/brijeshyadav2312"
+      },
+      {
+        "icon": "work",
+        "url": "https://www.linkedin.com/in/brijesh-yadav-78610619b"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/ky_brijesh"
+      },
+      {
+        "icon": "mail",
+        "url": "mailto:brijeshrnq2312@gmail.com"
+      },
+      {
+        "icon": "brand:vercel",
+        "url": "https://my-portfolio-chi-brown-62.vercel.app/"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true,
+    "shape": "soft"
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "Portfolio",
+        "url": "https://my-portfolio-chi-brown-62.vercel.app/",
+        "style": "filled"
+      },
+      {
+        "icon": "description",
+        "label": "Resume",
+        "url": "https://my-portfolio-chi-brown-62.vercel.app/brijesh-yadav-resume.pdf",
+        "style": "tonal"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/brijeshyadav2312?tab=repositories",
+        "style": "tonal"
+      }
+    ]
+  }
+}

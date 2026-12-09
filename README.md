@@ -1,67 +1,25 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile-light.svg" />
-  <img alt="Brijesh Yadav — Neofetch Profile" src="./profile-dark.svg" width="100%" />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Brijesh Yadav"></picture>
 
-<br/><br/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="13.577%" alt=""></picture><a href="https://github.com/brijeshyadav2312"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="16.014%" alt="github"></picture></a><a href="https://www.linkedin.com/in/brijesh-yadav-78610619b"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="21.159%" alt="work"></picture></a><a href="https://x.com/ky_brijesh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="10.814%" alt="x"></picture></a><a href="mailto:brijeshrnq2312@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-4-dark.svg"><img src="assets/social-4-light.svg" width="9.523%" alt="mail"></picture></a><a href="https://my-portfolio-chi-brown-62.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-5-dark.svg"><img src="assets/social-5-light.svg" width="15.332%" alt="vercel"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="13.577%" alt=""></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./bento-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./bento-light.svg" />
-  <img alt="Brijesh Yadav — GitHub & Engineering Stats" src="./bento-dark.svg" width="100%" />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-<br/><br/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=vercel&logoColor=e7a35c)](https://my-portfolio-chi-brown-62.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=8eb8b0)](https://www.linkedin.com/in/brijesh-yadav-78610619b)
-[![Email](https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=e7a35c)](mailto:brijeshrnq2312@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume_PDF-161b22?style=for-the-badge&logo=readthedocs&logoColor=f7f0e6)](https://my-portfolio-chi-brown-62.vercel.app/brijesh-yadav-resume.pdf)
+<a href="https://github.com/brijeshyadav2312/clip-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-clip-studio-dark.svg"><img src="assets/project-clip-studio-light.svg" width="49%" alt="clip-studio"></picture></a>&nbsp;<a href="https://github.com/brijeshyadav2312/responsive-audit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-responsive-audit-dark.svg"><img src="assets/project-responsive-audit-light.svg" width="49%" alt="responsive-audit"></picture></a>
+
+<a href="https://github.com/brijeshyadav2312/Hawaayein-weatherApp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hawaayein-weatherapp-dark.svg"><img src="assets/project-hawaayein-weatherapp-light.svg" width="49%" alt="Hawaayein-weatherApp"></picture></a>&nbsp;<a href="https://github.com/brijeshyadav2312/youtubevideo-download-ui"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-youtubevideo-download-ui-dark.svg"><img src="assets/project-youtubevideo-download-ui-light.svg" width="49%" alt="youtubevideo-download-ui"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
+
+<a href="https://my-portfolio-chi-brown-62.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="Portfolio"></picture></a>&nbsp;&nbsp;<a href="https://my-portfolio-chi-brown-62.vercel.app/brijesh-yadav-resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="Resume"></picture></a>&nbsp;&nbsp;<a href="https://github.com/brijeshyadav2312?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-3-dark.svg"><img src="assets/button-3-light.svg" width="auto" alt="All repositories"></picture></a>
+
+<a href="https://metawka.github.io/expressive-profile/?from=brijeshyadav2312"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
 </div>
-
----
-
-### Notable Projects
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/brijeshyadav2312/clip-studio">clip-studio</a></h4>
-      <p>Turn long videos into vertical, captioned shorts locally with face tracking, animated captions, and LLM highlight selection.</p>
-      <sub><code>JavaScript</code> · <code>LLM</code> · <code>Video Processing</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/brijeshyadav2312/responsive-audit">responsive-audit</a></h4>
-      <p>Agent skill and deterministic CLI for catching responsive layout breaks across exact breakpoints and device profiles.</p>
-      <sub><code>Node.js</code> · <code>Playwright</code> · <code>CLI</code> · <code>QA</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://theme-helper.vercel.app/">Theme Helper</a></h4>
-      <p>Light and dark theme token generator with live WCAG &amp; APCA contrast checks and one-click CSS / Tailwind exports.</p>
-      <sub><code>React</code> · <code>TypeScript</code> · <code>Vite</code> · <a href="https://theme-helper.vercel.app/">Live Demo ↗</a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/brijeshyadav2312/Hawaayein-weatherApp">Hawaayein Weather</a> ★ 4</h4>
-      <p>Accessible weather &amp; AQI dashboard with city search, geolocation, hourly/7-day forecasts, and keyboard/screen-reader support.</p>
-      <sub><code>React.js</code> · <code>Open-Meteo API</code> · <a href="https://hawaayein.netlify.app/">Live Demo ↗</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/brijeshyadav2312/MyPortfolio">MyPortfolio</a></h4>
-      <p>Editorial developer portfolio with dual warm-dark and warm-paper light themes, dynamic portrait ambient blur, and WCAG AA contrast.</p>
-      <sub><code>React</code> · <code>Vite</code> · <code>CSS3</code> · <a href="https://my-portfolio-chi-brown-62.vercel.app/">Live Site ↗</a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/brijeshyadav2312/youtubevideo-download-ui">youtubevideo-download-ui</a></h4>
-      <p>Interactive desktop UI for high-speed 4K/8K 60FPS video &amp; audio downloads with chunking, thumbnail preview, and progress tracking.</p>
-      <sub><code>Python</code> · <code>Desktop UI</code></sub>
-    </td>
-  </tr>
-</table>
