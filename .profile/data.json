@@ -1,0 +1,1030 @@
+{
+ "key": "1d61a1ca",
+ "stars": 7,
+ "contributions": 863,
+ "repos": 81,
+ "followers": 1,
+ "languages": [
+  [
+   "JavaScript",
+   1245742
+  ],
+  [
+   "Python",
+   343953
+  ],
+  [
+   "HTML",
+   257136
+  ],
+  [
+   "CSS",
+   223615
+  ],
+  [
+   "Java",
+   11252
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 27,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 10,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 9,
+    "today": true
+   },
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 3,
+  "longest": 21
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "Hawaayein-weatherApp",
+   "url": "https://github.com/brijeshyadav2312/Hawaayein-weatherApp",
+   "text": "Hawaayein (Weather App)",
+   "fork": false,
+   "stars": 4,
+   "language": "JavaScript",
+   "topics": [
+    "openweather-api",
+    "react",
+    "react-weather-app",
+    "weather-app",
+    "hawaayein",
+    "open-mateo"
+   ]
+  },
+  {
+   "name": "Gaamini-TrainInfo",
+   "url": "https://github.com/brijeshyadav2312/Gaamini-TrainInfo",
+   "text": "https://gaamini.netlify.app/",
+   "fork": false,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": [
+    "css",
+    "indian-railways",
+    "javascript",
+    "netlify",
+    "pnr",
+    "pnrstatus",
+    "react-app",
+    "reactjs",
+    "gaamini"
+   ]
+  },
+  {
+   "name": "Forbes-Clone",
+   "url": "https://github.com/brijeshyadav2312/Forbes-Clone",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "api",
+    "billionaires",
+    "forbes",
+    "forbes400",
+    "javascript",
+    "pagination",
+    "react-router-dom",
+    "reactapplication",
+    "reactjs"
+   ]
+  },
+  {
+   "name": "clip-studio",
+   "url": "https://github.com/brijeshyadav2312/clip-studio",
+   "text": "Turn long videos into vertical, captioned shorts locally with face tracking, animated captions, and LLM highlight selection.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "youtubevideo-download-ui",
+   "url": "https://github.com/brijeshyadav2312/youtubevideo-download-ui",
+   "text": "Modern interactive desktop UI for YouTube video & audio downloads (4K/8K 60FPS, high-speed chunking, thumbnail preview, progress tracking).",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "4k-video",
+    "60fps",
+    "customtkinter",
+    "desktop-app",
+    "ffmpeg",
+    "gui",
+    "python",
+    "yt-dlp",
+    "youtube-downloader-ui"
+   ]
+  },
+  {
+   "name": "youtubevideo-download",
+   "url": "https://github.com/brijeshyadav2312/youtubevideo-download",
+   "text": "High-speed YouTube video & audio downloader supporting 4K/8K 60FPS, high-quality Opus/AAC audio, throttling bypass, and playlists.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "4k-video",
+    "60fps",
+    "audio-downloader",
+    "ffmpeg",
+    "opus-audio",
+    "playlist-downloader",
+    "python",
+    "video-downloader",
+    "youtube-downloader",
+    "yt-dlp"
+   ]
+  },
+  {
+   "name": "responsive-audit",
+   "url": "https://github.com/brijeshyadav2312/responsive-audit",
+   "text": "Agent skill and deterministic CLI for auditing responsive layouts across breakpoints and device profiles.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "browser-automation",
+    "cli",
+    "playwright",
+    "qa",
+    "responsive-design",
+    "responsive-layout",
+    "web-development"
+   ]
+  },
+  {
+   "name": "Privacy-Policy",
+   "url": "https://github.com/brijeshyadav2312/Privacy-Policy",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "mail-server",
+   "url": "https://github.com/brijeshyadav2312/mail-server",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "userSearch",
+   "url": "https://github.com/brijeshyadav2312/userSearch",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "font-converter",
+   "url": "https://github.com/brijeshyadav2312/font-converter",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "ChitChat",
+   "url": "https://github.com/brijeshyadav2312/ChitChat",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "chat",
+    "chat-room",
+    "chatapp",
+    "chatroom",
+    "css",
+    "html",
+    "javascript",
+    "whatsapp-chat"
+   ]
+  },
+  {
+   "name": "GithubCommitAnalysis",
+   "url": "https://github.com/brijeshyadav2312/GithubCommitAnalysis",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "NodeGetFullName",
+   "url": "https://github.com/brijeshyadav2312/NodeGetFullName",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "HttpServerPractice",
+   "url": "https://github.com/brijeshyadav2312/HttpServerPractice",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Notemy-ReactApp",
+   "url": "https://github.com/brijeshyadav2312/Notemy-ReactApp",
+   "text": "In this Notemy app user can write his notes and apply some operations on it like create, Read, Update, and Delete.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "crud",
+    "crud-application",
+    "crud-operation",
+    "css",
+    "html",
+    "javascript",
+    "notebook",
+    "notes-app",
+    "notesapp",
+    "project"
+   ]
+  },
+  {
+   "name": "TicTacToe",
+   "url": "https://github.com/brijeshyadav2312/TicTacToe",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "AmazonClone",
+   "url": "https://github.com/brijeshyadav2312/AmazonClone",
+   "text": "Amazon Clone",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "amazon",
+    "amazonclone",
+    "clone-app",
+    "fakestore-api",
+    "fakestoreapi",
+    "react",
+    "reactapp",
+    "responsive-design",
+    "webdesign",
+    "e-commerce"
+   ]
+  },
+  {
+   "name": "CovidTracker",
+   "url": "https://github.com/brijeshyadav2312/CovidTracker",
+   "text": "Covid-Tracker-India",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "covid-19",
+    "covid-api",
+    "covid19-tracker",
+    "covidtracker",
+    "covidtracker-react-js",
+    "meterial-design",
+    "meterial-ui",
+    "rapidapi",
+    "react",
+    "reactapp"
+   ]
+  },
+  {
+   "name": "CleanCruiz",
+   "url": "https://github.com/brijeshyadav2312/CleanCruiz",
+   "text": "Landing Page",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": [
+    "frontend",
+    "frontenddesign",
+    "homepages",
+    "landing-page",
+    "responsive",
+    "responsive-design",
+    "webdevelopment"
+   ]
+  },
+  {
+   "name": "Moviex",
+   "url": "https://github.com/brijeshyadav2312/Moviex",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "movie-app",
+    "netlify",
+    "omdb-api",
+    "react-app",
+    "reactjs",
+    "moviex",
+    "css",
+    "javascript",
+    "meterial-ui",
+    "system-design"
+   ]
+  },
+  {
+   "name": "Weather",
+   "url": "https://github.com/brijeshyadav2312/Weather",
+   "text": "https://weatherassign.netlify.app/",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "assignment",
+    "react-app",
+    "reactjs",
+    "weather-app",
+    "weather-data"
+   ]
+  },
+  {
+   "name": "DirectoryApp",
+   "url": "https://github.com/brijeshyadav2312/DirectoryApp",
+   "text": "https://directoryapp.netlify.app/",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "css",
+    "directory",
+    "javascript",
+    "localstorage",
+    "reactjs",
+    "directory-app"
+   ]
+  },
+  {
+   "name": "EstateryClone",
+   "url": "https://github.com/brijeshyadav2312/EstateryClone",
+   "text": "https://estateryclone.netlify.app/",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "clone-app",
+    "css",
+    "javascript",
+    "netlify",
+    "reactjs",
+    "estatery"
+   ]
+  },
+  {
+   "name": "CalendarApp",
+   "url": "https://github.com/brijeshyadav2312/CalendarApp",
+   "text": "https://brijeshyadav2312.github.io/CalendarApp/",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": [
+    "calender-app",
+    "calender-event",
+    "css",
+    "html5",
+    "javascript",
+    "netlify"
+   ]
+  },
+  {
+   "name": "weather-icons",
+   "url": "https://github.com/brijeshyadav2312/weather-icons",
+   "text": "Free to use animated weather icons.",
+   "fork": true,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Airbnb-Clone",
+   "url": "https://github.com/brijeshyadav2312/Airbnb-Clone",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "airbnb",
+    "airbnb-clone",
+    "clone-app",
+    "css",
+    "javascript",
+    "reac-app",
+    "reactjs",
+    "responsive-design"
+   ]
+  },
+  {
+   "name": "Giphsy-GifApp",
+   "url": "https://github.com/brijeshyadav2312/Giphsy-GifApp",
+   "text": "https://giphsy.netlify.app/",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "css",
+    "gif",
+    "gif-app",
+    "giphy-api",
+    "javascript",
+    "reactjs"
+   ]
+  },
+  {
+   "name": "EmojiFii-App",
+   "url": "https://github.com/brijeshyadav2312/EmojiFii-App",
+   "text": "https://emojifii.netlify.app/",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "GitFii",
+   "url": "https://github.com/brijeshyadav2312/GitFii",
+   "text": "https://gitfii.netlify.app/",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "weathermap",
+   "url": "https://github.com/brijeshyadav2312/weathermap",
+   "text": "https://appweather99.netlify.app/",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "ParagraphTheme",
+   "url": "https://github.com/brijeshyadav2312/ParagraphTheme",
+   "text": "https://paragraphtheme.netlify.app/",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "ReduxPractice",
+   "url": "https://github.com/brijeshyadav2312/ReduxPractice",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "ContextAPI",
+   "url": "https://github.com/brijeshyadav2312/ContextAPI",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "MovieSearch",
+   "url": "https://github.com/brijeshyadav2312/MovieSearch",
+   "text": "https://prismatic-babka-7d8de8.netlify.app/",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "RecipeApp",
+   "url": "https://github.com/brijeshyadav2312/RecipeApp",
+   "text": "https://apprecipereact.netlify.app/",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "MarkdownApp",
+   "url": "https://github.com/brijeshyadav2312/MarkdownApp",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "CreatePass",
+   "url": "https://github.com/brijeshyadav2312/CreatePass",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "togleTheme",
+   "url": "https://github.com/brijeshyadav2312/togleTheme",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "moviesCard",
+   "url": "https://github.com/brijeshyadav2312/moviesCard",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "colorpicker",
+   "url": "https://github.com/brijeshyadav2312/colorpicker",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "template",
+   "url": "https://github.com/brijeshyadav2312/template",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "ReactJSX2",
+   "url": "https://github.com/brijeshyadav2312/ReactJSX2",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "ReactJSX",
+   "url": "https://github.com/brijeshyadav2312/ReactJSX",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "diwaliWishes",
+   "url": "https://github.com/brijeshyadav2312/diwaliWishes",
+   "text": "https://brijeshyadav2312.github.io/diwaliWishes/",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "DepositDashboard",
+   "url": "https://github.com/brijeshyadav2312/DepositDashboard",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "BankAccount",
+   "url": "https://github.com/brijeshyadav2312/BankAccount",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "FirstGit",
+   "url": "https://github.com/brijeshyadav2312/FirstGit",
+   "text": "hiiiiiiii",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "ATM-MACHINE-PROJECT--JAVA-",
+   "url": "https://github.com/brijeshyadav2312/ATM-MACHINE-PROJECT--JAVA-",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "facebookClone",
+   "url": "https://github.com/brijeshyadav2312/facebookClone",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "TwitterClone",
+   "url": "https://github.com/brijeshyadav2312/TwitterClone",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "wather-app",
+   "url": "https://github.com/brijeshyadav2312/wather-app",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "weatherApp",
+   "url": "https://github.com/brijeshyadav2312/weatherApp",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "07-13",
+   "url": "https://github.com/brijeshyadav2312/07-13",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "6march",
+   "url": "https://github.com/brijeshyadav2312/6march",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "27febtest",
+   "url": "https://github.com/brijeshyadav2312/27febtest",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "rockpaper",
+   "url": "https://github.com/brijeshyadav2312/rockpaper",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "calculator",
+   "url": "https://github.com/brijeshyadav2312/calculator",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "20feb",
+   "url": "https://github.com/brijeshyadav2312/20feb",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "youtoo",
+   "url": "https://github.com/brijeshyadav2312/youtoo",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "test13feb",
+   "url": "https://github.com/brijeshyadav2312/test13feb",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "11feb",
+   "url": "https://github.com/brijeshyadav2312/11feb",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "10feb2",
+   "url": "https://github.com/brijeshyadav2312/10feb2",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "10feb1",
+   "url": "https://github.com/brijeshyadav2312/10feb1",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "9feb2",
+   "url": "https://github.com/brijeshyadav2312/9feb2",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "9feb1",
+   "url": "https://github.com/brijeshyadav2312/9feb1",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "8feb2",
+   "url": "https://github.com/brijeshyadav2312/8feb2",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "8feb1",
+   "url": "https://github.com/brijeshyadav2312/8feb1",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "7feb",
+   "url": "https://github.com/brijeshyadav2312/7feb",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "5feb-11feb",
+   "url": "https://github.com/brijeshyadav2312/5feb-11feb",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "frontpages",
+   "url": "https://github.com/brijeshyadav2312/frontpages",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "demo",
+   "url": "https://github.com/brijeshyadav2312/demo",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "HtmlAssignment",
+   "url": "https://github.com/brijeshyadav2312/HtmlAssignment",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "assignmentjs",
+   "url": "https://github.com/brijeshyadav2312/assignmentjs",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "JavaScriptAssign",
+   "url": "https://github.com/brijeshyadav2312/JavaScriptAssign",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Readingo",
+   "url": "https://github.com/brijeshyadav2312/Readingo",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "ANPR",
+   "url": "https://github.com/brijeshyadav2312/ANPR",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "java-assignment",
+   "url": "https://github.com/brijeshyadav2312/java-assignment",
+   "text": "basic java codes (assignment)",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "frontend",
+   "url": "https://github.com/brijeshyadav2312/frontend",
+   "text": "this is my first frontend using only html css(internal)",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Screen_Recorder_Using_python",
+   "url": "https://github.com/brijeshyadav2312/Screen_Recorder_Using_python",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "brijeshyadav2312",
+   "url": "https://github.com/brijeshyadav2312/brijeshyadav2312",
+   "text": "Config files for my GitHub profile.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "config",
+    "github-config"
+   ]
+  }
+ ]
+}
