@@ -1,5 +1,5 @@
 {
- "key": "bbe32fe",
+ "key": "bf67a7e3",
  "stars": 7,
  "contributions": 917,
  "repos": 81,
@@ -105,9 +105,13 @@
    {
     "c": 0,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -116,7 +120,7 @@
   ]
  ],
  "streak": {
-  "current": 6,
+  "current": 0,
   "longest": 21
  },
  "pins": [],
