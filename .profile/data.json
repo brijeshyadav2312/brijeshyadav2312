@@ -1,25 +1,29 @@
 {
- "key": "e3e75143",
+ "key": "a33f2d22",
  "stars": 7,
- "contributions": 934,
- "repos": 35,
+ "contributions": 959,
+ "repos": 38,
  "followers": 1,
  "languages": [
   [
    "JavaScript",
-   1251960
+   1325478
   ],
   [
    "Python",
-   718560
+   931296
+  ],
+  [
+   "TypeScript",
+   730057
   ],
   [
    "CSS",
-   224122
+   424610
   ],
   [
    "HTML",
-   138320
+   283608
   ]
  ],
  "days": [
@@ -99,7 +103,7 @@
   ],
   [
    {
-    "c": 2,
+    "c": 27,
     "day": 27,
     "today": true
    },
@@ -181,6 +185,15 @@
    "topics": []
   },
   {
+   "name": "govpulse-ai",
+   "url": "https://github.com/brijeshyadav2312/govpulse-ai",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
    "name": "clip-studio",
    "url": "https://github.com/brijeshyadav2312/clip-studio",
    "text": "Turn long videos into vertical, captioned shorts locally with face tracking, animated captions, and LLM highlight selection.",
@@ -227,6 +240,24 @@
     "youtube-downloader",
     "yt-dlp"
    ]
+  },
+  {
+   "name": "theme-helper",
+   "url": "https://github.com/brijeshyadav2312/theme-helper",
+   "text": "Generate accessible, production-ready UI color themes from a single brand color.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "accessibility-repair-agent",
+   "url": "https://github.com/brijeshyadav2312/accessibility-repair-agent",
+   "text": "Accessibility scanner and review workbench built with Playwright, axe-core, Next.js, bounded crawling, safe interactive flows, durable scan jobs, policy gates, and reports.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
   },
   {
    "name": "responsive-audit",
